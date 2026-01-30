@@ -2,6 +2,16 @@
 
 This repository contains the Unity project source for **CollapseBlast**.
 
+## About the Game
+CollapseBlast is a simple **2D casual puzzle (block collapse)** game.
+The board is filled with colored blocks. When the player taps a block, the game finds the connected group of the same color:
+- If the group size is **2 or more**, the group is removed.
+- Blocks above fall down with a simple animation (gravity).
+- New blocks spawn from the top to fill empty cells.
+- Some cells can be **box obstacles** that take damage when a blast happens next to them.
+
+The main goal is to keep making valid moves and clear blocks while the board updates dynamically.
+
 ## Included
 - `Assets/` (scripts, configs, prefabs, etc.)
 - `Packages/`
