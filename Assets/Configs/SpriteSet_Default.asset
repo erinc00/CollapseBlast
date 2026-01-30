@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 958d0943452534e32b1392055d846a7b, type: 3}
+  m_Name: SpriteSet_Default
+  m_EditorClassIdentifier: 
+  colors:
+  - defaultIcon: {fileID: 21300000, guid: 59e3872207dab48f1b654c93a34abfab, type: 3}
+    firstIcon: {fileID: 21300000, guid: cad74ff0d649b48de92592d8c42b2824, type: 3}
+    secondIcon: {fileID: 21300000, guid: 7e6c40b8e93a742558c8c8770c2f0005, type: 3}
+    thirdIcon: {fileID: 21300000, guid: 829e3561c7f264d8b8ce9c768debe07f, type: 3}
+  - defaultIcon: {fileID: 21300000, guid: 3f01ee9d195ab45d49c86cb9aba91063, type: 3}
+    firstIcon: {fileID: 21300000, guid: bf2349797c733472aab40d5817671144, type: 3}
+    secondIcon: {fileID: 21300000, guid: 51084abfa08e04d7785c41d50b06bf63, type: 3}
+    thirdIcon: {fileID: 21300000, guid: 487197d07df4c4cef991c74ee5a11c91, type: 3}
+  - defaultIcon: {fileID: 21300000, guid: e0a98fdde1a9648ffa86b0c393b18fc3, type: 3}
+    firstIcon: {fileID: 21300000, guid: 091e8922b7bdc4378ae1e5eb42661bb1, type: 3}
+    secondIcon: {fileID: 21300000, guid: d5af880e9edb84e3680ceb8f5d225179, type: 3}
+    thirdIcon: {fileID: 21300000, guid: 882af1b57ae48412e977b2e6418b3ed7, type: 3}
+  - defaultIcon: {fileID: 21300000, guid: be3f4b9fb5f7e4d909b8ac5442a300a3, type: 3}
+    firstIcon: {fileID: 21300000, guid: 5be5448c1d6454aa0a6744f22d36b0e6, type: 3}
+    secondIcon: {fileID: 21300000, guid: 37028bc4d6d6f4685bb383f83b66404d, type: 3}
+    thirdIcon: {fileID: 21300000, guid: ff5b6d9188fcc4f2189e290f17a64192, type: 3}
+  - defaultIcon: {fileID: 21300000, guid: 93ad532e885484042a949f02e80505e7, type: 3}
+    firstIcon: {fileID: 21300000, guid: 290c10f57f36e475fa536c732f307c30, type: 3}
+    secondIcon: {fileID: 21300000, guid: 0fa27e03dc12e40feb5b06d0aefbb50b, type: 3}
+    thirdIcon: {fileID: 21300000, guid: 3ea217f73694f472e8dc12295986fb7f, type: 3}
+  - defaultIcon: {fileID: 21300000, guid: db6f03c01428243a9be80001ce4bac23, type: 3}
+    firstIcon: {fileID: 21300000, guid: a365a9d4db74f4662b1011ce52695870, type: 3}
+    secondIcon: {fileID: 21300000, guid: 114717215208f4391a34dca14944e42a, type: 3}
+    thirdIcon: {fileID: 21300000, guid: ef8ec4eb0655741d59f8c09367f44ac5, type: 3}
+  boxHp2: {fileID: 21300000, guid: 2d68ee05027c34637bb50cda6e38b514, type: 3}
+  boxHp1: {fileID: 21300000, guid: d690e80703c314e90a76c30c1f8c2fdd, type: 3}
